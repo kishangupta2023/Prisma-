@@ -36,7 +36,7 @@
     "@prisma/ts-builders": "workspace:*",
     "ci-info": "4.2.0",
     "fast-glob": "3.3.3",
-    "get-tsconfig": "4.10.0",
+    "get-tsconfig": "4.13.0",
     "indent-string": "4.0.0",
     "klona": "2.0.6",
     "package-up": "5.0.0",
